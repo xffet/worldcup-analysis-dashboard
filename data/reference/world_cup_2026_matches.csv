@@ -1,0 +1,105 @@
+match_number,match_date,kickoff_time_et,timezone,stage,round_code,group,match_label,home_team,away_team,venue_stadium,venue_city,venue_country,source_url
+1,2026-06-11,16:00,ET,Group Stage,Grp A,A,Mexico vs South Africa,Mexico,South Africa,Estadio Banorte,Mexico City,Mexico,https://worldcuphub.io/en/schedule
+2,2026-06-11,23:00,ET,Group Stage,Grp A,A,South Korea vs Czechia,South Korea,Czechia,Estadio Akron,Guadalajara,Mexico,https://worldcuphub.io/en/schedule
+3,2026-06-12,16:00,ET,Group Stage,Grp B,B,Canada vs Bosnia & Herzegovina,Canada,Bosnia & Herzegovina,BMO Field,Toronto,Canada,https://worldcuphub.io/en/schedule
+4,2026-06-12,22:00,ET,Group Stage,Grp D,D,United States vs Paraguay,United States,Paraguay,SoFi Stadium,Los Angeles,United States,https://worldcuphub.io/en/schedule
+5,2026-06-13,16:00,ET,Group Stage,Grp B,B,Qatar vs Switzerland,Qatar,Switzerland,Levi's Stadium,San Francisco,United States,https://worldcuphub.io/en/schedule
+6,2026-06-13,19:00,ET,Group Stage,Grp C,C,Brazil vs Morocco,Brazil,Morocco,MetLife Stadium,New York,United States,https://worldcuphub.io/en/schedule
+7,2026-06-13,20:00,ET,Group Stage,Grp E,E,Ivory Coast vs Ecuador,Ivory Coast,Ecuador,Lincoln Financial Field,Philadelphia,United States,https://worldcuphub.io/en/schedule
+8,2026-06-13,22:00,ET,Group Stage,Grp C,C,Haiti vs Scotland,Haiti,Scotland,Gillette Stadium,Boston,United States,https://worldcuphub.io/en/schedule
+9,2026-06-13,23:00,ET,Group Stage,Grp F,F,Sweden vs Tunisia,Sweden,Tunisia,Estadio BBVA,Monterrey,Mexico,https://worldcuphub.io/en/schedule
+10,2026-06-14,01:00,ET,Group Stage,Grp D,D,Australia vs Türkiye,Australia,Türkiye,BC Place,Vancouver,Canada,https://worldcuphub.io/en/schedule
+11,2026-06-14,14:00,ET,Group Stage,Grp E,E,Germany vs Curaçao,Germany,Curaçao,NRG Stadium,Houston,United States,https://worldcuphub.io/en/schedule
+12,2026-06-14,17:00,ET,Group Stage,Grp F,F,Netherlands vs Japan,Netherlands,Japan,AT&T Stadium,Dallas,United States,https://worldcuphub.io/en/schedule
+13,2026-06-15,13:00,ET,Group Stage,Grp H,H,Spain vs Cape Verde,Spain,Cape Verde,Mercedes-Benz Stadium,Atlanta,United States,https://worldcuphub.io/en/schedule
+14,2026-06-15,16:00,ET,Group Stage,Grp G,G,Belgium vs Egypt,Belgium,Egypt,Lumen Field,Seattle,United States,https://worldcuphub.io/en/schedule
+15,2026-06-15,19:00,ET,Group Stage,Grp H,H,Saudi Arabia vs Uruguay,Saudi Arabia,Uruguay,Hard Rock Stadium,Miami,United States,https://worldcuphub.io/en/schedule
+16,2026-06-15,22:00,ET,Group Stage,Grp G,G,Iran vs New Zealand,Iran,New Zealand,SoFi Stadium,Los Angeles,United States,https://worldcuphub.io/en/schedule
+17,2026-06-15,22:00,ET,Group Stage,Grp J,J,Argentina vs Algeria,Argentina,Algeria,GEHA Field at Arrowhead Stadium,Kansas City,United States,https://worldcuphub.io/en/schedule
+18,2026-06-16,01:00,ET,Group Stage,Grp J,J,Austria vs Jordan,Austria,Jordan,Levi's Stadium,San Francisco,United States,https://worldcuphub.io/en/schedule
+19,2026-06-16,14:00,ET,Group Stage,Grp K,K,Portugal vs DR Congo,Portugal,DR Congo,NRG Stadium,Houston,United States,https://worldcuphub.io/en/schedule
+20,2026-06-16,16:00,ET,Group Stage,Grp I,I,France vs Senegal,France,Senegal,MetLife Stadium,New York,United States,https://worldcuphub.io/en/schedule
+21,2026-06-16,17:00,ET,Group Stage,Grp L,L,England vs Croatia,England,Croatia,AT&T Stadium,Dallas,United States,https://worldcuphub.io/en/schedule
+22,2026-06-16,19:00,ET,Group Stage,Grp I,I,Iraq vs Norway,Iraq,Norway,Gillette Stadium,Boston,United States,https://worldcuphub.io/en/schedule
+23,2026-06-16,20:00,ET,Group Stage,Grp L,L,Ghana vs Panama,Ghana,Panama,BMO Field,Toronto,Canada,https://worldcuphub.io/en/schedule
+24,2026-06-16,23:00,ET,Group Stage,Grp K,K,Uzbekistan vs Colombia,Uzbekistan,Colombia,Estadio Banorte,Mexico City,Mexico,https://worldcuphub.io/en/schedule
+25,2026-06-18,13:00,ET,Group Stage,Grp A,A,Czechia vs South Africa,Czechia,South Africa,Mercedes-Benz Stadium,Atlanta,United States,https://worldcuphub.io/en/schedule
+26,2026-06-18,16:00,ET,Group Stage,Grp B,B,Switzerland vs Bosnia & Herzegovina,Switzerland,Bosnia & Herzegovina,SoFi Stadium,Los Angeles,United States,https://worldcuphub.io/en/schedule
+27,2026-06-18,19:00,ET,Group Stage,Grp B,B,Canada vs Qatar,Canada,Qatar,BC Place,Vancouver,Canada,https://worldcuphub.io/en/schedule
+28,2026-06-18,22:00,ET,Group Stage,Grp A,A,Mexico vs South Korea,Mexico,South Korea,Estadio Akron,Guadalajara,Mexico,https://worldcuphub.io/en/schedule
+29,2026-06-19,16:00,ET,Group Stage,Grp D,D,United States vs Australia,United States,Australia,Lumen Field,Seattle,United States,https://worldcuphub.io/en/schedule
+30,2026-06-19,19:00,ET,Group Stage,Grp C,C,Scotland vs Morocco,Scotland,Morocco,Gillette Stadium,Boston,United States,https://worldcuphub.io/en/schedule
+31,2026-06-19,21:00,ET,Group Stage,Grp E,E,Ecuador vs Curaçao,Ecuador,Curaçao,GEHA Field at Arrowhead Stadium,Kansas City,United States,https://worldcuphub.io/en/schedule
+32,2026-06-19,22:00,ET,Group Stage,Grp C,C,Brazil vs Haiti,Brazil,Haiti,Lincoln Financial Field,Philadelphia,United States,https://worldcuphub.io/en/schedule
+33,2026-06-19,22:00,ET,Group Stage,Grp D,D,Türkiye vs Paraguay,Türkiye,Paraguay,Levi's Stadium,San Francisco,United States,https://worldcuphub.io/en/schedule
+34,2026-06-20,14:00,ET,Group Stage,Grp F,F,Netherlands vs Sweden,Netherlands,Sweden,NRG Stadium,Houston,United States,https://worldcuphub.io/en/schedule
+35,2026-06-20,17:00,ET,Group Stage,Grp E,E,Germany vs Ivory Coast,Germany,Ivory Coast,BMO Field,Toronto,Canada,https://worldcuphub.io/en/schedule
+36,2026-06-20,22:00,ET,Group Stage,Grp F,F,Tunisia vs Japan,Tunisia,Japan,Estadio BBVA,Monterrey,Mexico,https://worldcuphub.io/en/schedule
+37,2026-06-20,22:00,ET,Group Stage,Grp G,G,New Zealand vs Egypt,New Zealand,Egypt,BC Place,Vancouver,Canada,https://worldcuphub.io/en/schedule
+38,2026-06-21,13:00,ET,Group Stage,Grp H,H,Spain vs Saudi Arabia,Spain,Saudi Arabia,Mercedes-Benz Stadium,Atlanta,United States,https://worldcuphub.io/en/schedule
+39,2026-06-21,16:00,ET,Group Stage,Grp G,G,Belgium vs Iran,Belgium,Iran,SoFi Stadium,Los Angeles,United States,https://worldcuphub.io/en/schedule
+40,2026-06-21,19:00,ET,Group Stage,Grp H,H,Uruguay vs Cape Verde,Uruguay,Cape Verde,Hard Rock Stadium,Miami,United States,https://worldcuphub.io/en/schedule
+41,2026-06-22,14:00,ET,Group Stage,Grp J,J,Argentina vs Austria,Argentina,Austria,AT&T Stadium,Dallas,United States,https://worldcuphub.io/en/schedule
+42,2026-06-22,18:00,ET,Group Stage,Grp I,I,France vs Iraq,France,Iraq,Lincoln Financial Field,Philadelphia,United States,https://worldcuphub.io/en/schedule
+43,2026-06-22,20:00,ET,Group Stage,Grp L,L,Panama vs Croatia,Panama,Croatia,BMO Field,Toronto,Canada,https://worldcuphub.io/en/schedule
+44,2026-06-22,21:00,ET,Group Stage,Grp I,I,Norway vs Senegal,Norway,Senegal,MetLife Stadium,New York,United States,https://worldcuphub.io/en/schedule
+45,2026-06-22,23:00,ET,Group Stage,Grp K,K,Colombia vs DR Congo,Colombia,DR Congo,Estadio Akron,Guadalajara,Mexico,https://worldcuphub.io/en/schedule
+46,2026-06-23,14:00,ET,Group Stage,Grp K,K,Portugal vs Uzbekistan,Portugal,Uzbekistan,NRG Stadium,Houston,United States,https://worldcuphub.io/en/schedule
+47,2026-06-23,17:00,ET,Group Stage,Grp L,L,England vs Ghana,England,Ghana,Gillette Stadium,Boston,United States,https://worldcuphub.io/en/schedule
+48,2026-06-23,20:00,ET,Group Stage,Grp J,J,Jordan vs Algeria,Jordan,Algeria,Levi's Stadium,San Francisco,United States,https://worldcuphub.io/en/schedule
+49,2026-06-24,16:00,ET,Group Stage,Grp B,B,Switzerland vs Canada,Switzerland,Canada,BC Place,Vancouver,Canada,https://worldcuphub.io/en/schedule
+50,2026-06-24,16:00,ET,Group Stage,Grp B,B,Bosnia & Herzegovina vs Qatar,Bosnia & Herzegovina,Qatar,Lumen Field,Seattle,United States,https://worldcuphub.io/en/schedule
+51,2026-06-24,19:00,ET,Group Stage,Grp C,C,Scotland vs Brazil,Scotland,Brazil,Hard Rock Stadium,Miami,United States,https://worldcuphub.io/en/schedule
+52,2026-06-24,19:00,ET,Group Stage,Grp C,C,Morocco vs Haiti,Morocco,Haiti,Mercedes-Benz Stadium,Atlanta,United States,https://worldcuphub.io/en/schedule
+53,2026-06-24,20:00,ET,Group Stage,Grp F,F,Japan vs Sweden,Japan,Sweden,AT&T Stadium,Dallas,United States,https://worldcuphub.io/en/schedule
+54,2026-06-24,20:00,ET,Group Stage,Grp F,F,Tunisia vs Netherlands,Tunisia,Netherlands,GEHA Field at Arrowhead Stadium,Kansas City,United States,https://worldcuphub.io/en/schedule
+55,2026-06-24,22:00,ET,Group Stage,Grp A,A,Czechia vs Mexico,Czechia,Mexico,Estadio Banorte,Mexico City,Mexico,https://worldcuphub.io/en/schedule
+56,2026-06-24,22:00,ET,Group Stage,Grp A,A,South Africa vs South Korea,South Africa,South Korea,Estadio BBVA,Monterrey,Mexico,https://worldcuphub.io/en/schedule
+57,2026-06-24,23:00,ET,Group Stage,Grp D,D,Türkiye vs United States,Türkiye,United States,SoFi Stadium,Los Angeles,United States,https://worldcuphub.io/en/schedule
+58,2026-06-24,23:00,ET,Group Stage,Grp D,D,Paraguay vs Australia,Paraguay,Australia,Levi's Stadium,San Francisco,United States,https://worldcuphub.io/en/schedule
+59,2026-06-25,17:00,ET,Group Stage,Grp E,E,Ecuador vs Germany,Ecuador,Germany,MetLife Stadium,New York,United States,https://worldcuphub.io/en/schedule
+60,2026-06-25,17:00,ET,Group Stage,Grp E,E,Curaçao vs Ivory Coast,Curaçao,Ivory Coast,Lincoln Financial Field,Philadelphia,United States,https://worldcuphub.io/en/schedule
+61,2026-06-25,21:00,ET,Group Stage,Grp H,H,Cape Verde vs Saudi Arabia,Cape Verde,Saudi Arabia,NRG Stadium,Houston,United States,https://worldcuphub.io/en/schedule
+62,2026-06-25,21:00,ET,Group Stage,Grp H,H,Uruguay vs Spain,Uruguay,Spain,Estadio Akron,Guadalajara,Mexico,https://worldcuphub.io/en/schedule
+63,2026-06-26,00:00,ET,Group Stage,Grp G,G,Egypt vs Iran,Egypt,Iran,Lumen Field,Seattle,United States,https://worldcuphub.io/en/schedule
+64,2026-06-26,00:00,ET,Group Stage,Grp G,G,New Zealand vs Belgium,New Zealand,Belgium,BC Place,Vancouver,Canada,https://worldcuphub.io/en/schedule
+65,2026-06-26,16:00,ET,Group Stage,Grp I,I,Norway vs France,Norway,France,Gillette Stadium,Boston,United States,https://worldcuphub.io/en/schedule
+66,2026-06-26,16:00,ET,Group Stage,Grp I,I,Senegal vs Iraq,Senegal,Iraq,BMO Field,Toronto,Canada,https://worldcuphub.io/en/schedule
+67,2026-06-26,20:30,ET,Group Stage,Grp K,K,Colombia vs Portugal,Colombia,Portugal,Hard Rock Stadium,Miami,United States,https://worldcuphub.io/en/schedule
+68,2026-06-26,20:30,ET,Group Stage,Grp K,K,DR Congo vs Uzbekistan,DR Congo,Uzbekistan,Mercedes-Benz Stadium,Atlanta,United States,https://worldcuphub.io/en/schedule
+69,2026-06-26,23:00,ET,Group Stage,Grp J,J,Algeria vs Austria,Algeria,Austria,GEHA Field at Arrowhead Stadium,Kansas City,United States,https://worldcuphub.io/en/schedule
+70,2026-06-26,23:00,ET,Group Stage,Grp J,J,Jordan vs Argentina,Jordan,Argentina,AT&T Stadium,Dallas,United States,https://worldcuphub.io/en/schedule
+71,2026-06-27,18:00,ET,Group Stage,Grp L,L,Panama vs England,Panama,England,MetLife Stadium,New York,United States,https://worldcuphub.io/en/schedule
+72,2026-06-27,18:00,ET,Group Stage,Grp L,L,Croatia vs Ghana,Croatia,Ghana,Lincoln Financial Field,Philadelphia,United States,https://worldcuphub.io/en/schedule
+73,2026-06-28,15:00,ET,Round of 32,R32,,2A vs 2B,2A,2B,SoFi Stadium,Los Angeles,United States,https://worldcuphub.io/en/schedule
+74,2026-06-29,13:00,ET,Round of 32,R32,,1C vs 2F,1C,2F,NRG Stadium,Houston,United States,https://worldcuphub.io/en/schedule
+75,2026-06-29,16:30,ET,Round of 32,R32,,1E vs 3ACDF,1E,3ACDF,Gillette Stadium,Boston,United States,https://worldcuphub.io/en/schedule
+76,2026-06-29,20:00,ET,Round of 32,R32,,1F vs 2C,1F,2C,Estadio BBVA,Monterrey,Mexico,https://worldcuphub.io/en/schedule
+77,2026-06-29,21:00,ET,Round of 32,R32,,1A vs 3CEFHI,1A,3CEFHI,Estadio Banorte,Mexico City,Mexico,https://worldcuphub.io/en/schedule
+78,2026-06-30,13:00,ET,Round of 32,R32,,2E vs 2I,2E,2I,AT&T Stadium,Dallas,United States,https://worldcuphub.io/en/schedule
+79,2026-06-30,17:00,ET,Round of 32,R32,,1I vs 3CDFGH,1I,3CDFGH,MetLife Stadium,New York,United States,https://worldcuphub.io/en/schedule
+80,2026-06-30,20:00,ET,Round of 32,R32,,1D vs 3BEFIJ,1D,3BEFIJ,Levi's Stadium,San Francisco,United States,https://worldcuphub.io/en/schedule
+81,2026-07-01,12:00,ET,Round of 32,R32,,1L vs 3EHIJK,1L,3EHIJK,Mercedes-Benz Stadium,Atlanta,United States,https://worldcuphub.io/en/schedule
+82,2026-07-01,16:00,ET,Round of 32,R32,,1G vs 3AEHIJ,1G,3AEHIJ,Lumen Field,Seattle,United States,https://worldcuphub.io/en/schedule
+83,2026-07-02,15:00,ET,Round of 32,R32,,1H vs 2J,1H,2J,SoFi Stadium,Los Angeles,United States,https://worldcuphub.io/en/schedule
+84,2026-07-02,19:00,ET,Round of 32,R32,,2K vs 2L,2K,2L,BMO Field,Toronto,Canada,https://worldcuphub.io/en/schedule
+85,2026-07-02,23:00,ET,Round of 32,R32,,1B vs 3EFGIJ,1B,3EFGIJ,BC Place,Vancouver,Canada,https://worldcuphub.io/en/schedule
+86,2026-07-03,14:00,ET,Round of 32,R32,,2D vs 2G,2D,2G,AT&T Stadium,Dallas,United States,https://worldcuphub.io/en/schedule
+87,2026-07-03,18:00,ET,Round of 32,R32,,1J vs 2H,1J,2H,Hard Rock Stadium,Miami,United States,https://worldcuphub.io/en/schedule
+88,2026-07-03,21:30,ET,Round of 32,R32,,1K vs 3DEIJL,1K,3DEIJL,GEHA Field at Arrowhead Stadium,Kansas City,United States,https://worldcuphub.io/en/schedule
+89,2026-07-04,15:00,ET,Round of 16,R16,,W73 vs W76,W73,W76,NRG Stadium,Houston,United States,https://worldcuphub.io/en/schedule
+90,2026-07-04,19:00,ET,Round of 16,R16,,W74 vs W78,W74,W78,SoFi Stadium,Los Angeles,United States,https://worldcuphub.io/en/schedule
+91,2026-07-04,21:00,ET,Round of 16,R16,,W75 vs W77,W75,W77,MetLife Stadium,New York,United States,https://worldcuphub.io/en/schedule
+92,2026-07-05,18:00,ET,Round of 16,R16,,W79 vs W81,W79,W81,Lincoln Financial Field,Philadelphia,United States,https://worldcuphub.io/en/schedule
+93,2026-07-05,21:00,ET,Round of 16,R16,,W80 vs W82,W80,W82,Lumen Field,Seattle,United States,https://worldcuphub.io/en/schedule
+94,2026-07-06,17:00,ET,Round of 16,R16,,W83 vs W84,W83,W84,AT&T Stadium,Dallas,United States,https://worldcuphub.io/en/schedule
+95,2026-07-06,21:00,ET,Round of 16,R16,,W85 vs W88,W85,W88,Mercedes-Benz Stadium,Atlanta,United States,https://worldcuphub.io/en/schedule
+96,2026-07-07,21:00,ET,Round of 16,R16,,W86 vs W87,W86,W87,Gillette Stadium,Boston,United States,https://worldcuphub.io/en/schedule
+97,2026-07-09,18:00,ET,Quarter-finals,QF,,W89 vs W90,W89,W90,Gillette Stadium,Boston,United States,https://worldcuphub.io/en/schedule
+98,2026-07-10,19:00,ET,Quarter-finals,QF,,W91 vs W92,W91,W92,SoFi Stadium,Los Angeles,United States,https://worldcuphub.io/en/schedule
+99,2026-07-11,16:00,ET,Quarter-finals,QF,,W93 vs W94,W93,W94,Hard Rock Stadium,Miami,United States,https://worldcuphub.io/en/schedule
+100,2026-07-11,21:00,ET,Quarter-finals,QF,,W95 vs W96,W95,W96,GEHA Field at Arrowhead Stadium,Kansas City,United States,https://worldcuphub.io/en/schedule
+101,2026-07-14,20:00,ET,Semi-finals,SF,,W97 vs W98,W97,W98,AT&T Stadium,Dallas,United States,https://worldcuphub.io/en/schedule
+102,2026-07-15,20:00,ET,Semi-finals,SF,,W99 vs W100,W99,W100,Mercedes-Benz Stadium,Atlanta,United States,https://worldcuphub.io/en/schedule
+103,2026-07-18,16:00,ET,Third-place play-off,3rd,,L101 vs L102,L101,L102,Hard Rock Stadium,Miami,United States,https://worldcuphub.io/en/schedule
+104,2026-07-19,16:00,ET,Final,Final,,W101 vs W102,W101,W102,MetLife Stadium,New York,United States,https://worldcuphub.io/en/schedule

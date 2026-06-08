@@ -1,0 +1,49 @@
+group,team,confederation
+A,Mexico,Concacaf
+A,South Africa,CAF
+A,Korea Republic,AFC
+A,Czechia,UEFA
+B,Canada,Concacaf
+B,Bosnia and Herzegovina,UEFA
+B,Qatar,AFC
+B,Switzerland,UEFA
+C,Brazil,CONMEBOL
+C,Haiti,Concacaf
+C,Morocco,CAF
+C,Scotland,UEFA
+D,USA,Concacaf
+D,Australia,AFC
+D,Paraguay,CONMEBOL
+D,Turkiye,UEFA
+E,Germany,UEFA
+E,Curacao,Concacaf
+E,Cote d'Ivoire,CAF
+E,Ecuador,CONMEBOL
+F,Netherlands,UEFA
+F,Japan,AFC
+F,Sweden,UEFA
+F,Tunisia,CAF
+G,Belgium,UEFA
+G,Egypt,CAF
+G,IR Iran,AFC
+G,New Zealand,OFC
+H,Spain,UEFA
+H,Cabo Verde,CAF
+H,Saudi Arabia,AFC
+H,Uruguay,CONMEBOL
+I,France,UEFA
+I,Senegal,CAF
+I,Iraq,AFC
+I,Norway,UEFA
+J,Argentina,CONMEBOL
+J,Algeria,CAF
+J,Austria,UEFA
+J,Jordan,AFC
+K,Portugal,UEFA
+K,Colombia,CONMEBOL
+K,Uzbekistan,AFC
+K,Congo DR,CAF
+L,England,UEFA
+L,Croatia,UEFA
+L,Ghana,CAF
+L,Panama,Concacaf

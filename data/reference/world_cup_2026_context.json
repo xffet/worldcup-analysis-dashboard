@@ -1,0 +1,82 @@
+{
+  "tournament": "FIFA World Cup 2026",
+  "start_date": "2026-06-11",
+  "end_date": "2026-07-19",
+  "hosts": [
+    "Canada",
+    "Mexico",
+    "United States"
+  ],
+  "host_cities": [
+    "Atlanta",
+    "Boston",
+    "Dallas",
+    "Guadalajara",
+    "Houston",
+    "Kansas City",
+    "Los Angeles",
+    "Mexico City",
+    "Miami",
+    "Monterrey",
+    "New York New Jersey",
+    "Philadelphia",
+    "San Francisco Bay Area",
+    "Seattle",
+    "Toronto",
+    "Vancouver"
+  ],
+  "team_count": 48,
+  "group_count": 12,
+  "groups": [
+    "Group A",
+    "Group B",
+    "Group C",
+    "Group D",
+    "Group E",
+    "Group F",
+    "Group G",
+    "Group H",
+    "Group I",
+    "Group J",
+    "Group K",
+    "Group L"
+  ],
+  "group_stage_matches": 72,
+  "knockout_rounds": [
+    "Round of 32",
+    "Round of 16",
+    "Quarter-finals",
+    "Semi-finals",
+    "Third-place play-off",
+    "Final"
+  ],
+  "total_matches": 104,
+  "knockout_qualifiers_per_group": 2,
+  "best_third_place_qualifiers": 8,
+  "group_points_rule": {
+    "win": 3,
+    "draw": 1,
+    "loss": 0
+  },
+  "group_tiebreakers": [
+    "Points in matches between tied teams",
+    "Goal difference in matches between tied teams",
+    "Goals scored in matches between tied teams",
+    "Overall goal difference",
+    "Overall goals scored",
+    "Team conduct score",
+    "Most recent FIFA/Coca-Cola Men's World Ranking"
+  ],
+  "best_third_place_tiebreakers": [
+    "Overall points",
+    "Overall goal difference",
+    "Overall goals scored",
+    "Team conduct score",
+    "Most recent FIFA/Coca-Cola Men's World Ranking"
+  ],
+  "notes": [
+    "Each team plays three group-stage matches.",
+    "Top two teams from each group plus the eight best third-place teams reach the Round of 32.",
+    "Finalists can play up to eight matches under the expanded format."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "tournament": "FIFA World Cup 2026",
+  "start_date": "2026-06-11",
+  "end_date": "2026-07-19",
+  "hosts": [
+    "Canada",
+    "Mexico",
+    "United States"
+  ],
+  "groups": [
+    "Group A",
+    "Group B",
+    "Group C",
+    "Group D",
+    "Group E",
+    "Group F",
+    "Group G",
+    "Group H",
+    "Group I",
+    "Group J",
+    "Group K",
+    "Group L"
+  ],
+  "total_matches": 104,
+  "matches_with_odds": 72,
+  "total_future_markets": 260,
+  "last_updated_utc": "2026-06-08T14:09:12+00:00",
+  "next_match_id": "1",
+  "format": {
+    "group_count": 12,
+    "group_stage_matches": 72,
+    "knockout_rounds": [
+      "Round of 32",
+      "Round of 16",
+      "Quarter-finals",
+      "Semi-finals",
+      "Third-place play-off",
+      "Final"
+    ],
+    "knockout_qualifiers_per_group": 2,
+    "best_third_place_qualifiers": 8,
+    "group_points_rule": {
+      "win": 3,
+      "draw": 1,
+      "loss": 0
+    },
+    "group_tiebreakers": [
+      "Points in matches between tied teams",
+      "Goal difference in matches between tied teams",
+      "Goals scored in matches between tied teams",
+      "Overall goal difference",
+      "Overall goals scored",
+      "Team conduct score",
+      "Most recent FIFA/Coca-Cola Men's World Ranking"
+    ],
+    "best_third_place_tiebreakers": [
+      "Overall points",
+      "Overall goal difference",
+      "Overall goals scored",
+      "Team conduct score",
+      "Most recent FIFA/Coca-Cola Men's World Ranking"
+    ]
+  }
+}
